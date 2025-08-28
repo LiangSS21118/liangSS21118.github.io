@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>驚喜禮物</title>
+  <link rel="stylesheet" href="gift-style.css">
+</head>
+<body>
+  <h1>🎉 驚喜！生日快樂！</h1>
+  <img src="gift.png" alt="禮物圖片" class="gift-img">
+  <p>希望今天充滿歡樂與幸福 💝</p>
+
+  <button id="surpriseBtn">查看更多驚喜 🎈</button>
+  <button id="capsuleBtn">✉️ 寫一封時光膠囊</button> <!-- 新增按鈕 -->
+
+  <script src="gift-script.js"></script>
+  <script>
+    // capsule 按鈕導向 letter.html
+    const capsuleBtn = document.getElementById('capsuleBtn');
+    capsuleBtn.addEventListener('click', () => {
+      window.location.href = 'letter.html';
+    });
+  </script>
+</body>
+</html>

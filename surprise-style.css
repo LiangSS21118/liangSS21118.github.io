@@ -1,0 +1,102 @@
+body {
+    font-family: sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background: linear-gradient(135deg, #fff5e6, #ffe6f0);
+    overflow-y: auto;
+    text-align: center;
+    padding-top: 20px;
+    position: relative; /* 確保彩帶絕對定位正常 */
+  }
+  
+  h1 {
+    color: #ff7f50;
+    font-size: 2em;
+    animation: pop 1s ease-out;
+    margin-bottom: 15px;
+  }
+  
+  @keyframes pop {
+    0% { transform: scale(0.5); opacity: 0; }
+    100% { transform: scale(1); opacity: 1; }
+  }
+  
+  p {
+    font-size: 1.1em;
+    max-width: 90%;
+    color: #333;
+    margin-bottom: 20px;
+  }
+  
+  .buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 8px; /* 調整圖片間距 */
+    width: 80%;
+    max-width: 320px;
+    align-items: center;
+  }
+  
+  .jump-img {
+    width: 80%;
+    max-width: 200px;
+    cursor: pointer;
+    border-radius: 12px;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  
+  .jump-img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  }
+  
+  .link-btn {
+    margin-top: 12px;
+    font-size: 0.95em;
+    color: #ff4081;
+    text-decoration: underline;
+  }
+  
+  .link-btn:hover {
+    color: #ff7f50;
+  }
+  
+  /* 彩帶 */
+  .confetti {
+    position: absolute;
+    width: 10px;
+    height: 20px;
+    top: -20px;
+    animation: fall linear forwards;
+    border-radius: 3px;
+  }
+  
+  @keyframes fall {
+    to { transform: translateY(100vh) rotate(360deg); }
+  }
+  
+  /* 氣球 */
+  .balloon {
+    position: absolute;
+    bottom: -100px;
+    width: 40px;
+    height: 60px;
+    border-radius: 50%;
+    animation: floatUp linear infinite;
+  }
+  
+  @keyframes floatUp {
+    from { transform: translateY(0); }
+    to { transform: translateY(-120vh); }
+  }
+  
+  /* 手機版微調 */
+  @media (max-width: 360px) {
+    .jump-img { max-width: 150px; }
+    .link-btn { font-size: 0.85em; }
+  }
+  

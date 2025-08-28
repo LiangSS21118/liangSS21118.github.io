@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2023 回顧影片</title>
+  <style>
+    body {
+      font-family: "Microsoft JhengHei", sans-serif;
+      text-align: center;
+      background: linear-gradient(135deg, #fffbe6, #ffe6f7);
+      margin: 0;
+      padding: 20px;
+    }
+    h1 { color: #ff7f50; margin-bottom: 10px; }
+    p { margin-bottom: 20px; font-size: 1.1em; }
+    video {
+      width: 100%;
+      max-width: 360px; /* 適合手機大小 */
+      height: auto;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      margin-bottom: 20px;
+    }
+    .back-btn {
+      background: #ff4081;
+      color: white;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 8px;
+      font-size: 1em;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    .back-btn:hover { background: #ff6699; }
+  </style>
+</head>
+<body>
+  <h1>🎥 2023 回顧影片</h1>
+  <p>一起來回顧當時的美好時光吧 💖</p>
+
+  <video controls>
+    <source src="2023.mp4" type="video/mp4">
+    你的瀏覽器不支援影片播放。
+  </video>
+
+  <br>
+  <button class="back-btn" onclick="window.history.back()">返回</button>
+</body>
+</html>
